@@ -46,3 +46,4 @@ ssh persephone
 ```
 
 # Access files remotely within your local machine's file explorer using Samba
+**_On MacOS:_**
