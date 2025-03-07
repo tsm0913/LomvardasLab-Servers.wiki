@@ -53,10 +53,12 @@ ssh persephone
 ```
 #Artemis
 smb://129.236.162.70/<YOUR_USERNAME>
+
 #Aphrodite
-smb://129.236.163.44/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
-smb://129.236.163.44/home/<YOUR_USERNAME>
-#Persephone
 smb://aphrodite.lomvardas.zi.columbia.edu/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
 smb://aphrodite.lomvardas.zi.columbia.edu/home/<YOUR_USERNAME>
+
+#Persephone
+smb://129.236.163.44/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
+smb://129.236.163.44/home/<YOUR_USERNAME>
 ```
