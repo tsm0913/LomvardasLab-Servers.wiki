@@ -1,3 +1,5 @@
+# Compute remotely via ssh
+
 ### **_On your personal machine in terminal:_**
 **1. Check if you have a "private key" and "public key" file:**
 ```bash
@@ -42,3 +44,5 @@ ssh artemis
 ssh aphrodite
 ssh persephone
 ```
+
+# Access files remotely within your local machine's file explorer using Samba
