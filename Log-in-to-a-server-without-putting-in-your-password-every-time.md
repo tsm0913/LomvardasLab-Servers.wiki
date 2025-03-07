@@ -1,5 +1,5 @@
-**_On your personal machine in terminal:_**
-1. Check if you have a "private key" and "public key" file:
+### **_On your personal machine in terminal:_**
+**1. Check if you have a "private key" and "public key" file:**
 ```bash
 ls ~/.ssh/id_rsa
 ls ~/.ssh/id_rsa.pub
@@ -13,7 +13,7 @@ chmod 644 ~/.ssh/id_rsa.pub
 ```
 _NB- if you put in a password, you will have to enter this key password everytime you ssh._
 
-2. Type nano ~/.ssh/config and enter the following, replacing the placeholder with your username:
+**2. Type nano ~/.ssh/config and enter the following, replacing the placeholder with your username:**
 ```
 Host artemis
     HostName 129.236.162.70
@@ -29,7 +29,16 @@ Host persephone
     IdentityFile ~/.ssh/id_rsa
 ```
 
-3. Share your ssh-key with the server of choice, e.g.:
+**3. Share your ssh-key with the server of choice:**
 ```
 ssh-copy-id <YOUR_USERNAME>@artemis
+ssh-copy-id <YOUR_USERNAME>@aphrodite
+ssh-copy-id <YOUR_USERNAME>@persephone
+```
+
+**4. Now you can access the server by simply typing:**
+```
+ssh artemis
+ssh aphrodite
+ssh persephone
 ```
