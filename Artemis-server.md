@@ -4,5 +4,6 @@ Artemis is the newest LomvardasLab server, having launched in March 2025. Some o
 > 64 CPU cores @3,7 GHz (128 CPU threads)
 
 **Memory:** 503 GB
-
-**GPU:** NVIDIA RTX 4000 Ada Generation with ≈20GB VRAM
+> DDR5 RAM, 5600 MT/s
+**GPU:** NVIDIA RTX 4000 Ada Generation 
+> ≈20GB VRAM
