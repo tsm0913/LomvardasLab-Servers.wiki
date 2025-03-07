@@ -47,3 +47,5 @@ ssh persephone
 
 # Access files remotely within your local machine's file explorer using Samba
 ### **_On MacOS:_**
+
+**1. In finder, type Cmd+K, or click "Go > Connect to Server"**
