@@ -49,3 +49,8 @@ ssh persephone
 ### **_On MacOS:_**
 
 **1. In finder, type Cmd+K, or click "Go > Connect to Server"**
+**2. Input one of the following, depending on the server to which you with to connect**
+```
+#Artemis
+smb://129.236.162.70/<YOUR_USERNAME>
+```
