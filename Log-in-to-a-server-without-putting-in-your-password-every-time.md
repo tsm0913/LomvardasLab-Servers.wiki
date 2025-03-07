@@ -7,10 +7,13 @@ ls ~/.ssh/id_rsa.pub
 > if you do not have these files, generate a key pair by typing:
 ```bash
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/id_rsa
+chmod 644 ~/.ssh/id_rsa.pub
 ```
 _NB- if you put in a password, you will have to enter this key password everytime you ssh._
 
-2. Type nano ~/.ssh/config and enter the following, replacing relevant details:
+2. Type nano ~/.ssh/config and enter the following, replacing the placeholder with your username:
 ```
 Host artemis
     HostName 129.236.162.70
@@ -24,4 +27,9 @@ Host persephone
     HostName 129.236.163.44
     User <YOUR_USERNAME>
     IdentityFile ~/.ssh/id_rsa
+```
+
+3. Share your ssh-key with the server of choice, e.g.:
+```
+ssh-copy-id <YOUR_USERNAME>@artemis
 ```
