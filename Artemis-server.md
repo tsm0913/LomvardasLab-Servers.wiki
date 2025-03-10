@@ -32,9 +32,14 @@ Artemis, integrates the home folder and media folder on the back end, so you don
 #### General sequencing analysis tools
 - basespace-cli-v2
 ```
+# Command-line input
 bs
 ```
 - samtools
+```
+# Command-line input
+samtools
+```
 - fastqc
 - bedtools
 - docker
