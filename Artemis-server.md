@@ -41,10 +41,26 @@ bs
 samtools
 ```
 - fastqc
+```
+# Command-line input
+fastqc
+```
 - bedtools
+```
+bedtools
+```
 - docker
+```
+docker
+```
 - cutadapt
+```
+cutadapt
+```
 - fastp
+```
+fastp
+```
 
 #### Sequence aligners
 - STAR
