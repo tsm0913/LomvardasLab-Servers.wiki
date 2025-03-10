@@ -64,19 +64,47 @@ fastp
 
 #### Sequence aligners
 - STAR
+```
+STAR
+```
 - Bowtie2
+```
+bowtie2
+```
 - BWA
+```
+bwa
+```
 - Subread
+```
+subread-align
+```
 - Minimap2
+```
+minimap2
+```
+- Hisat2
+```
+hisat2
+```
 
 #### Peak callers
 - Genrich
+```
+Genrich
+```
 - MACS2 (in progress)
 
 #### Motif analysis
 - Homer
+```
+# Directly type whatever homer command you need to run
+# Scripts located in:
+# /software/homer/bin
+```
 
 ### Hi-C analysis
 - distiller-nf
-- Hisat2
-- 
+```
+# Run the following commands to get analysis files
+```
