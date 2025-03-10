@@ -1,1 +1,1 @@
-Welcome to the server_management wiki!
+Welcome to the **LomvardasLab-Servers** wiki!
