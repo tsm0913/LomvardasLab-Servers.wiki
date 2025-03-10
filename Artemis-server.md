@@ -19,4 +19,5 @@ Each user on Artemis has 2,5TB of space onto which they have full control can sa
 Artemis, integrates the home folder and media folder on the back end, so you don't need to think about it. On the user end, everything appears in the home folder. You can write ≤2,5TB with no issues, after which you will find that you cannot write any more and need to clear up space.
 
 ### Shared resources
-1. ```bash /software```
+1. ```/software``` - contains a multitude of useful analysis programs. By default, ```/software/bin``` is added to your path and you can run these programs directly from the command line.
+2. ```/reference/genomeRef``` - contains genomes and annotation files.
