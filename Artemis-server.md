@@ -23,3 +23,36 @@ Artemis, integrates the home folder and media folder on the back end, so you don
 2. ```/reference/genomeRef``` - contains genomes and annotation files.
 
 # Pre-installed software
+
+#### General analysis
+- python
+- conda
+- R
+
+#### General sequencing analysis tools
+- basespace-cli-v2
+- samtools
+- fastqc
+- bedtools
+- docker
+- cutadapt
+- fastp
+
+#### Sequence aligners
+- STAR
+- Bowtie2
+- BWA
+- Subread
+- Minimap2
+
+#### Peak callers
+- Genrich
+- MACS2 (in progress)
+
+#### Motif analysis
+- Homer
+
+### Hi-C analysis
+- distiller-nf
+- Hisat2
+- 
