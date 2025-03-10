@@ -21,3 +21,5 @@ Artemis, integrates the home folder and media folder on the back end, so you don
 ### Shared resources
 1. ```/software``` - contains a multitude of useful analysis programs. By default, ```/software/bin``` is added to your path and you can run these programs directly from the command line.
 2. ```/reference/genomeRef``` - contains genomes and annotation files.
+
+### Pre-installed software
