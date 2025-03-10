@@ -8,7 +8,7 @@ Welcome to the **LomvardasLab-Servers** wiki!
 **[Accessing lab servers](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Accessing-the-lab-servers-from-your-personal-machine)**
 
 # Under construction
-_Example analyses and scripts_
-_Aphrodite server_
-_Persephone server_
-_Lab datasets_
+* _Example analyses and scripts_
+* _Aphrodite server_
+* _Persephone server_
+* _Lab datasets_
