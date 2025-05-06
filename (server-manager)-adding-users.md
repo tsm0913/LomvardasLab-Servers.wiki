@@ -24,14 +24,14 @@ sudo chmod g+s <PATH_TO_DIR>
 sudo mkdir /sys/fs/cgroup/user_jobs
 ```
 
-2. Set a memory limit (e.g. 96GB).
+2. Set a memory limit (e.g. 64GB).
 ```
-echo $((96 * 1024 * 1024 * 1024)) | sudo tee /sys/fs/cgroup/user_jobs/memory.max
+echo $((64 * 1024 * 1024 * 1024)) | sudo tee /sys/fs/cgroup/user_jobs/memory.max
 ```
 
-3. Set a CPU core limit (e.g. 16).
+3. Set a CPU core limit (e.g. 8).
 ```
-echo "1600000 100000" | sudo tee /sys/fs/cgroup/user_jobs/cpu.max
+echo "800000 100000" | sudo tee /sys/fs/cgroup/user_jobs/cpu.max
 ```
 
 4. Add current and future user processes to the cgroup:
