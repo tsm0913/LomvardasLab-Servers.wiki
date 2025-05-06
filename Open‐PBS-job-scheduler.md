@@ -1,4 +1,4 @@
-1. Add to your environment (should be done automatically).
+1. Add to your environment (should already be done on user creation).
 ```bash
 echo "source /etc/profile.d/pbs.sh" >> ~/.bashrc
 ```
