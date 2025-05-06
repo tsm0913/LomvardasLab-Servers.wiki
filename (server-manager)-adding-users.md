@@ -74,7 +74,8 @@ After=network.target
 
 [Service]
 Type=oneshot
-ExecStart=/home/artemis_admin/server_management/src/scripts/pbsExemptionRemainAfterExit=yes
+ExecStart=/home/artemis_admin/server_management/src/scripts/pbsExemption
+RemainAfterExit=yes
 
 [Install]
 WantedBy=multi-user.target
