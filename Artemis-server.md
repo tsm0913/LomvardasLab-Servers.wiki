@@ -1,4 +1,5 @@
 Artemis is the newest LomvardasLab server, having launched in March 2025.
+If you need help with anything related to Artemis, please fill out [this form](https://forms.gle/4a7XD3h298XSkW3W9). I will check for new requests Friday, and will do my best to have a solution (or at least a response) by the following Monday.
 
 # Hardware specifications
 **CPU:** AMD Ryzen Threadripper PRO 7985WX. 
