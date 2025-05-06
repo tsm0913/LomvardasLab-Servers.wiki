@@ -42,4 +42,41 @@ echo "+memory +cpu" | sudo tee /sys/fs/cgroup/cgroup.subtree_control
 
 5. Exclude job scheduler
 ```
+sudo mkdir -p /sys/fs/cgroup/pbs_daemons
+echo "max" | sudo tee /sys/fs/cgroup/pbs_daemons/memory.max
+echo "max" | sudo tee /sys/fs/cgroup/pbs_daemons/cpu.max
+```
+Get PIDs for daemons:
+```
+pgrep pbs_server
+pgrep pbs_sched
+pgrep pbs_mom
+```
+Move PBS Daemons to new CGroup for each ID
+
+Create startup script (in src)
+
+Make it executable
+```bash
+sudo chmod +x /usr/local/bin/move_pbs_to_cgroup.sh
+```
+
+Create systemd service file
+```
+sudo nano /etc/systemd/system/move_pbs_to_cgroup.service
+```
+
+Add the following
+```
+[Unit]
+Description=Move PBS daemons to the pbs_daemons cgroup
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/move_pbs_to_cgroup.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
 ```
