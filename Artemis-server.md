@@ -23,6 +23,9 @@ Artemis, integrates the home folder and media folder on the back end, so you don
 1. ```/software``` - contains a multitude of useful analysis programs. By default, ```/software/bin``` is added to your path and you can run these programs directly from the command line.
 2. ```/reference/genomeRef``` - contains genomes and annotation files.
 
+### Resource limits
+At any one time, each user is limited to 8-CPU cores and 64GB RAM. If you need to do anything more resource intensive, you will need to submit it through the Open-PBS job scheduler. Click here for more details.
+
 # Pre-installed software
 
 #### General analysis
