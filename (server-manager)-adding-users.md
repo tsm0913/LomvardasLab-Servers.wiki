@@ -80,3 +80,18 @@ RemainAfterExit=yes
 [Install]
 WantedBy=multi-user.target
 ```
+
+Reload systemd
+```
+sudo systemctl daemon-reload
+```
+
+Enable the service so that it runs automatically at boot:
+```
+sudo systemctl enable move_pbs_to_cgroup.service
+```
+
+Start the service immediately:
+```
+sudo systemctl start move_pbs_to_cgroup.service
+```
