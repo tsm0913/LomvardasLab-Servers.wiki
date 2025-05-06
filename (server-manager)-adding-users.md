@@ -74,8 +74,7 @@ After=network.target
 
 [Service]
 Type=oneshot
-ExecStart=/usr/local/bin/move_pbs_to_cgroup.sh
-RemainAfterExit=yes
+ExecStart=/home/artemis_admin/server_management/src/scripts/pbsExemptionRemainAfterExit=yes
 
 [Install]
 WantedBy=multi-user.target
