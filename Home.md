@@ -1,5 +1,3 @@
-# LOMVARDAS LABORATORY SERVERS
-
 # Getting started
 **[Accessing lab servers](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Accessing-the-lab-servers-from-your-personal-machine)**
 
