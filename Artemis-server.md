@@ -28,12 +28,12 @@ At any one time, each user is limited to 8-CPU cores and 64GB RAM. If you need t
 
 # Pre-installed software
 
-#### General analysis
+### General analysis
 - python
 - conda
 - R
 
-#### General sequencing analysis tools
+### General sequencing analysis tools
 - basespace-cli-v2
 ```
 # Command-line input
@@ -66,7 +66,7 @@ cutadapt
 fastp
 ```
 
-#### Sequence aligners
+### Sequence aligners
 - STAR
 ```
 STAR
@@ -92,14 +92,14 @@ minimap2
 hisat2
 ```
 
-#### Peak callers
+### Peak callers
 - Genrich
 ```
 Genrich
 ```
 - MACS2 (in progress)
 
-#### Motif analysis
+### Motif analysis
 - Homer
 ```
 # Directly type whatever homer command you need to run
