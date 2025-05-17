@@ -1,4 +1,4 @@
-Artemis is set up t ouse openpbs as a job scheduler.
+Artemis is set up to use openpbs as a job scheduler.
 
 # Installation
 
