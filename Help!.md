@@ -1,5 +1,7 @@
 Your server admins are:
+
 **Aphrodite + Persephone:** [Miao](mailto:mw3777@columbia.edu)
+
 **Artemis**: [Tibby](mailto:tsm2140@cumc.columbia.edu)
 
 # Aphrodite + Persephone
