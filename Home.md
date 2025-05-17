@@ -17,7 +17,7 @@
 
 # Server admins
 
-**Tips & tricks**
+**[Tips & tricks]**(https://github.com/tsm0913/LomvardasLab-Servers/wiki/Admins-%E2%80%90-tips-&-tricks)
 
 **Aphrodite server**
 
