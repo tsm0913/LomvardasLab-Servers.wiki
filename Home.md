@@ -2,6 +2,8 @@ Welcome to the **LomvardasLab-Servers** wiki!
 
 # Lab servers
 
+**Aphrodite server**
+**Persephone server**
 **[Artemis server](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Artemis-server)**
 
 # Getting started
