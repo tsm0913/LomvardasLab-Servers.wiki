@@ -1,3 +1,9 @@
+# Biweekly backups
+
+# Media folder backups
+
+# New fastq backups
+
 # Mounted external storage
 
 ## Engram
@@ -22,3 +28,4 @@ sudo /sbin/mount.cifs --verbose -o vers=2.1,user="$UNI",domain=adcu.columbia.edu
 **Login for status check:** On the local network, visit //10.37.160.82/. User: lomvardas, Pass: smell346.
 
 ## Icarus
+
