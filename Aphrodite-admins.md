@@ -17,6 +17,8 @@ sudo /sbin/mount.cifs --verbose -o vers=2.1,user="$UNI",domain=adcu.columbia.edu
 ## Hermes
 **Description:** Hermes is our laboratory's storage location for lightly-processed data (i.e., .bam and .bigwig files). _NB-_ it is managed by users and all users have read/write access! These data can be accessed from Aphrodite via a symlink at /media/storageB/mm10-data. 
 
+**Mount-point:** /mnt/hermes
+
 **Login for status check:** On the local network, visit //10.37.160.82/. User: lomvardas, Pass: smell346.
 
 ## Icarus
