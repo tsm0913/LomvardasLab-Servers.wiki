@@ -1,4 +1,7 @@
-Welcome to the **LomvardasLab-Servers** wiki!
+# LOMVARDAS LABORATORY SERVERS
+
+# Getting started
+**[Accessing lab servers](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Accessing-the-lab-servers-from-your-personal-machine)**
 
 # Lab servers
 
@@ -7,9 +10,6 @@ Welcome to the **LomvardasLab-Servers** wiki!
 **Persephone server**
 
 **[Artemis server](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Artemis-server)**
-
-# Getting started
-**[Accessing lab servers](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Accessing-the-lab-servers-from-your-personal-machine)**
 
 # Under construction
 * _Example analyses and scripts_
