@@ -14,3 +14,8 @@
 * _Aphrodite server_
 * _Persephone server_
 * _Lab datasets_
+
+# Server admins
+**Aphrodite server**
+**Persephone server**
+**Artemis server**
