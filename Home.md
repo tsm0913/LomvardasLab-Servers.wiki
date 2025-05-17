@@ -1,4 +1,5 @@
-# [I need server-related help!](https://forms.gle/4a7XD3h298XSkW3W9)
+# [I need server-related help!]
+Click **[here](https://forms.gle/4a7XD3h298XSkW3W9)**!
 
 # Getting started
 **[Accessing lab servers](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Accessing-the-lab-servers-from-your-personal-machine)**
