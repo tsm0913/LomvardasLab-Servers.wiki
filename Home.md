@@ -26,4 +26,4 @@ Click **[here](https://github.com/tsm0913/LomvardasLab-Servers/wiki/Help!)**!
 
 **Persephone admins**
 
-**Artemis admins**
+**Artemis admins**(https://github.com/tsm0913/LomvardasLab-Servers/wiki/Artemis-admins)
