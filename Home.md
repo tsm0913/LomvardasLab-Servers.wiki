@@ -1,4 +1,4 @@
-# [I need server-related help!]
+# I need server-related help!
 Click **[here](https://forms.gle/4a7XD3h298XSkW3W9)**!
 
 # Getting started
