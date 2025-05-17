@@ -1,8 +1,8 @@
 # Biweekly backups
 
-# Media folder backups
+## Media folder backups
 
-# New fastq backups
+## New fastq backups
 
 # Mounted external storage
 
