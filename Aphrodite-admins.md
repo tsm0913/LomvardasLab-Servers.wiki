@@ -1,4 +1,4 @@
-# Re-mounting external storage
+# Mounted external storage
 
 ## Engram
 **Description:** Engram is Zuckerman Institute's cloud storage solution. 
