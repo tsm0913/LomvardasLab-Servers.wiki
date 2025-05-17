@@ -1,7 +1,9 @@
 # Re-mounting external storage
 
 ## Engram
-Engram is Zuckerman Institute's cloud storage solution. It is mounted at **/mnt/Engram_Locker**
+**Description:** Engram is Zuckerman Institute's cloud storage solution. 
+
+**Mount-point:** /mnt/Engram_Locker
 
 To remount Engram after a reboot, copy-paste the following into Terminal and follow the prompts (note, you will have to first put in your sudo password and then your UNI password):
 
@@ -13,5 +15,8 @@ sudo /sbin/mount.cifs --verbose -o vers=2.1,user="$UNI",domain=adcu.columbia.edu
 ```
 
 ## Hermes
+**Description:** Hermes is our laboratory's storage location for lightly-processed data (i.e., .bam and .bigwig files). _NB-_ it is managed by users and all users have read/write access! These data can be accessed from Aphrodite via a symlink at /media/storageB/mm10-data. 
+
+**Login for status check:** On the local network, visit //10.37.160.82/. User: lomvardas, Pass: smell346.
 
 ## Icarus
