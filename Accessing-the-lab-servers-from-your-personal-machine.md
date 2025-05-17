@@ -1,3 +1,6 @@
+# Download the Columbia University VPN on your personal machine for remote access
+**1. See the [linked article.](https://www.cuit.columbia.edu/install-vpn)** _NB- you must always be logged into the VPN to access the servers off of Columbia internet._
+
 # Compute remotely via ssh
 
 ### **_On your personal machine in terminal:_**
