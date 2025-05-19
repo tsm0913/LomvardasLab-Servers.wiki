@@ -1,6 +1,13 @@
 # Biweekly backups
 
+## Initial setup
+
 ## Media folder backups
+
+1. Run the following command. This will backup all of the home and media directories to Icarus. A log file will be saved in /media/storageA/aphrodite_admin_media/backup_logs
+```bash
+backup_aphrodite.sh /media/storageA/aphrodite_admin_media/backup_logs/
+```
 
 ## New fastq backups
 
