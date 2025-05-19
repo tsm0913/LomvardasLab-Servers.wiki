@@ -10,6 +10,9 @@ backup_aphrodite.sh /media/storageA/aphrodite_admin_media/backup_logs/
 ```
 
 ## New fastq backups
+```bash
+backup_new_fastqs.sh /media/storageA/aphrodite_admin_media/backup_logs/
+```
 
 # Mounted external storage
 
