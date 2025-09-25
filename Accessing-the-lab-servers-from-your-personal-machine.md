@@ -55,7 +55,7 @@ ssh persephone
 **2. Input one of the following, depending on the server to which you with to connect**
 ```
 #Artemis
-smb://129.236.162.70/<YOUR_USERNAME>
+smb://129.236.162.164/<YOUR_USERNAME>
 
 #Aphrodite
 smb://aphrodite.lomvardas.zi.columbia.edu/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
