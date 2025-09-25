@@ -21,7 +21,7 @@ _NB- if you put in a password, you will have to enter this key password everytim
 **2. Type nano ~/.ssh/config and enter the following, replacing the placeholder with your username:**
 ```
 Host artemis
-    HostName 129.236.162.70
+    HostName 129.236.162.164
     User <YOUR_USERNAME>
     IdentityFile ~/.ssh/id_rsa
 Host aphrodite
