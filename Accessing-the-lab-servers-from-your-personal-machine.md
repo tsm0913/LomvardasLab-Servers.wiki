@@ -125,7 +125,28 @@ done
 ```bash
 sudo chmod +x /usr/local/bin/mount_destinations.sh
 ```
-**8. Run the following to add the script to startup items:**
+**8. Run the following to generate a xml that will run the script on startup:**
 ```bash
-osascript -e 'tell application "System Events" to make login item at end with properties {path:"/usr/local/bin/mount_destinations.sh", hidden:false}'
+nano ~/Library/LaunchAgents/com.user.mount_destinations.plist
+```
+paste
+```bash
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.mount_destinations</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/mount_destinations.sh</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+</dict>
+</plist>
+```
+load this to automatically run on startup:
+```bash
+launchctl load ~/Library/LaunchAgents/com.user.mount_destinations.plist
 ```
