@@ -89,3 +89,13 @@ and add the following assign the remote directory to your local mountpoint, e.g.
 #Replace my username with your own and the IP address with that of the server filesystem you are trying to mount
 /Users/tibby/tsmArtemis   -fstype=smbfs   ://tibby@129.236.162.164/tibby
 ```
+**4. Refresh mounts:**
+```bash
+sudo automount -u                     
+sudo automount -vc
+```
+**5. Open the mount point directly once to authenticate (add your password to keychain to enable auto-connect going forward)**
+```bash
+open smb://tibby@129.236.162.164/tibby
+```
+**Now, clicking on the mountpoint should automatically mount the filesystem!**
