@@ -76,4 +76,16 @@ and paste the following line at the bottom:
 ```bash
 /-    auto_smb    -nosuid
 ```
-
+**2. Create a custom mount path on your local machine, e.g.:**
+```bash
+mkdir -p ~/tsmArtemis
+```
+**3. Create/edit the auto_smb file:**
+```bash
+sudo nano /etc/auto_smb
+```
+and add the following assign the remote directory to your local mountpoint, e.g.:**
+```bash
+#Replace my username with your own and the IP address with that of the server filesystem you are trying to mount
+/Users/tibby/tsmArtemis   -fstype=smbfs   ://tibby@129.236.162.164/tibby
+```
