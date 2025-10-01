@@ -99,3 +99,33 @@ sudo automount -vc
 open smb://tibby@129.236.162.164/tibby
 ```
 **Now, clicking on the mountpoint should automatically mount the filesystem!**
+**6. Create a new script that will be run at startup to automatically mount (if available):**
+```bash
+sudo nano /usr/local/bin/mount_destinations.sh
+```
+paste the following (with your own path):
+```bash
+#!/bin/bash
+# Trigger autofs mount(s) for multiple network destinations
+
+# List of autofs mount points — add new ones here
+MOUNTPOINTS=(
+    "/Users/tibby/tsmArtemis"
+    # Add more mountpoints as needed
+)
+
+# Loop through each mount point and access it
+for MOUNT in "${MOUNTPOINTS[@]}"; do
+    if [ -d "$MOUNT" ]; then
+        ls "$MOUNT" >/dev/null 2>&1
+    fi
+done
+```
+**7. Make the script executable:**
+```bash
+sudo chmod +x /usr/local/bin/mount_destinations.sh
+```
+**8. Run the following to add the script to startup items:**
+```bash
+osascript -e 'tell application "System Events" to make login item at end with properties {path:"/usr/local/bin/mount_destinations.sh", hidden:false}'
+```
