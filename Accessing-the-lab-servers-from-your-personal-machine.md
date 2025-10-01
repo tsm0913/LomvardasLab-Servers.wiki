@@ -65,3 +65,15 @@ smb://aphrodite.lomvardas.zi.columbia.edu/home/<YOUR_USERNAME>
 smb://129.236.163.44/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
 smb://129.236.163.44/home/<YOUR_USERNAME>
 ```
+
+# Automatically mount server filesystem to a custom location on your local filesystem
+### **_On MacOS:_**
+**1. In terminal, open the auto_master file**
+```bash
+sudo nano /etc/auto_master
+```
+and paste the following line at the bottom:
+```bash
+/-    auto_smb    -nosuid
+```
+
