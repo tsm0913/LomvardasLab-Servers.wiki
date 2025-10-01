@@ -99,6 +99,7 @@ sudo automount -vc
 open smb://tibby@129.236.162.164/tibby
 ```
 **Now, clicking on the mountpoint should automatically mount the filesystem!**
+
 **6. Create a new script that will be run at startup to automatically mount (if available):**
 ```bash
 sudo nano /usr/local/bin/mount_destinations.sh
