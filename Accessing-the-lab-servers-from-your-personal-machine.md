@@ -21,7 +21,7 @@ _NB- if you put in a password, you will have to enter this key password everytim
 **2. Type nano ~/.ssh/config and enter the following, replacing the placeholder with your username:**
 ```
 Host artemis
-    HostName 129.236.162.164
+    HostName 129.236.162.16
     User <YOUR_USERNAME>
     IdentityFile ~/.ssh/id_rsa
 Host aphrodite
@@ -55,7 +55,7 @@ ssh persephone
 **2. Input one of the following, depending on the server to which you with to connect**
 ```
 #Artemis
-smb://129.236.162.164/<YOUR_USERNAME>
+smb://129.236.162.16/<YOUR_USERNAME>
 
 #Aphrodite
 smb://aphrodite.lomvardas.zi.columbia.edu/media/<YOUR_MEDIA_FOLDER>/<YOUR_USERNAME>
@@ -87,7 +87,7 @@ sudo nano /etc/auto_smb
 and add the following assign the remote directory to your local mountpoint, e.g.:**
 ```bash
 #Replace my username with your own and the IP address with that of the server filesystem you are trying to mount
-/Users/tibby/tsmArtemis   -fstype=smbfs   ://tibby@129.236.162.164/tibby
+/Users/tibby/tsmArtemis   -fstype=smbfs   ://tibby@129.236.162.16/tibby
 ```
 **4. Refresh mounts:**
 ```bash
@@ -96,7 +96,7 @@ sudo automount -vc
 ```
 **5. Open the mount point directly once to authenticate (add your password to keychain to enable auto-connect going forward)**
 ```bash
-open smb://tibby@129.236.162.164/tibby
+open smb://tibby@129.236.162.16/tibby
 ```
 **Now, clicking on the mountpoint should automatically mount the filesystem!**
 
